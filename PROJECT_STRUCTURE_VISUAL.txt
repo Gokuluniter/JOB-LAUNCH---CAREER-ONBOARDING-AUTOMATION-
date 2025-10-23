@@ -1,0 +1,128 @@
+┌─────────────────────────────────────────────────────────────────────────────────┐
+│                           STUDENT JOB PORTAL PROJECT STRUCTURE                 │
+└─────────────────────────────────────────────────────────────────────────────────┘
+
+📁 Student Job Portal/
+│
+├── 🔧 CONFIGURATION FILES
+│   ├── 📄 package.json                    (Dependencies & Scripts)
+│   ├── 📄 package-lock.json               (Locked Dependencies)
+│   ├── 📄 vite.config.ts                  (Build Configuration)
+│   ├── 📄 tsconfig.json                   (TypeScript Config)
+│   ├── 📄 tsconfig.app.json              (App TypeScript Config)
+│   ├── 📄 tsconfig.node.json             (Node TypeScript Config)
+│   ├── 📄 tailwind.config.js             (Tailwind CSS Config)
+│   ├── 📄 postcss.config.js              (PostCSS Config)
+│   ├── 📄 eslint.config.js               (ESLint Config)
+│   └── 📄 env.example                     (Environment Variables)
+│
+├── 🌐 ENTRY POINT
+│   └── 📄 index.html                     (HTML Entry Point)
+│
+├── 📦 DEPENDENCIES
+│   └── 📁 node_modules/                  (NPM Dependencies)
+│
+├── 🧪 TESTING
+│   └── 📄 test-rapidapi.js               (API Testing)
+│
+└── 📁 src/                               (SOURCE CODE)
+    │
+    ├── 🚀 MAIN FILES
+    │   ├── 📄 App.tsx                    (Main Application Component)
+    │   ├── 📄 main.tsx                   (React Entry Point)
+    │   ├── 📄 index.css                  (Global Styles)
+    │   └── 📄 vite-env.d.ts              (Vite Type Definitions)
+    │
+    ├── 📁 components/                    (UI COMPONENTS)
+    │   ├── 📁 __tests__/
+    │   │   └── 📄 InterviewFlow.test.tsx (Component Tests)
+    │   ├── 📄 ApplicationFlow.tsx         (Job Application Process)
+    │   ├── 📄 CacheManager.tsx           (Data Caching)
+    │   ├── 📄 Header.tsx                 (Navigation Header)
+    │   ├── 📄 InterviewSimulation.tsx    (Interview Experience)
+    │   ├── 📄 JobCard.tsx                (Individual Job Display)
+    │   ├── 📄 JobList.tsx                (Job Listings)
+    │   ├── 📄 JobOfferScreen.tsx         (Job Offer Display)
+    │   ├── 📄 PDFUpload.tsx              (Resume Upload)
+    │   ├── 📄 ResultsScreen.tsx          (Assessment Results)
+    │   ├── 📄 SimulationBadge.tsx        (Simulation Indicator)
+    │   ├── 📄 TamilNaduJobStats.tsx      (Market Statistics)
+    │   └── 📄 WelcomeScreen.tsx          (Landing Page)
+    │
+    ├── 📁 config/                         (CONFIGURATION)
+    │   └── 📄 apiConfig.ts               (API Configuration)
+    │
+    ├── 📁 contexts/                      (STATE MANAGEMENT)
+    │   └── 📄 JobContext.tsx             (Global Job State)
+    │
+    ├── 📁 data/                          (STATIC DATA)
+    │   ├── 📄 departmentQuestions.ts     (Interview Questions)
+    │   └── 📄 mockData.ts                (Mock Data & Fallbacks)
+    │
+    ├── 📁 hooks/                         (CUSTOM HOOKS)
+    │   └── 📄 useJobs.ts                  (Job Data Management)
+    │
+    ├── 📁 services/                      (BUSINESS LOGIC)
+    │   ├── 📁 __tests__/
+    │   │   └── 📄 cybersecurityJobService.test.ts (Service Tests)
+    │   ├── 📄 cybersecurityJobDemo.ts   (Cybersecurity Demo)
+    │   ├── 📄 cybersecurityJobService.ts (Cybersecurity Jobs)
+    │   ├── 📄 emailService.ts            (Email Notifications)
+    │   ├── 📄 indianJobListingService.ts (Indian Job Portals)
+    │   ├── 📄 jobApiService.ts           (Main Job API Service)
+    │   ├── 📄 realJobListingService.ts   (Real Job Listings)
+    │   ├── 📄 realResumeScoringService.ts (Resume Scoring)
+    │   ├── 📄 realTimeJobService.ts      (Real-time Jobs)
+    │   └── 📄 resumeScoringService.ts    (Resume Analysis)
+    │
+    └── 📁 types/                         (TYPE DEFINITIONS)
+        └── 📄 index.ts                   (TypeScript Interfaces)
+
+┌─────────────────────────────────────────────────────────────────────────────────┐
+│                              ARCHITECTURE LAYERS                              │
+└─────────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│   PRESENTATION  │    │   BUSINESS      │    │   DATA          │
+│     LAYER       │    │     LAYER       │    │     LAYER       │
+├─────────────────┤    ├─────────────────┤    ├─────────────────┤
+│ • Components    │    │ • Services      │    │ • APIs          │
+│ • UI/UX        │    │ • Business      │    │ • External      │
+│ • State Mgmt    │    │   Logic         │    │   Sources       │
+│ • User          │    │ • Assessment    │    │ • Mock Data     │
+│   Interaction   │    │ • Scoring       │    │ • Caching      │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────────┐
+│                              KEY FEATURES                                      │
+└─────────────────────────────────────────────────────────────────────────────────┘
+
+🎯 CORE FUNCTIONALITY
+├── 👤 User Management (Welcome Screen, Student Profiles)
+├── 🔍 Job Discovery (Job Listings, Search & Filter)
+├── 📝 Application Process (Resume Upload, Cover Letter)
+├── 🎤 Interview Simulation (Department-specific Questions)
+├── 📊 Assessment & Scoring (Resume Analysis, Interview Results)
+└── 📧 Job Offers (Email Notifications, Acceptance Flow)
+
+🔧 TECHNICAL STACK
+├── ⚛️  React 18.3.1 (Frontend Framework)
+├── 📘 TypeScript 5.5.3 (Type Safety)
+├── ⚡ Vite 5.4.2 (Build Tool)
+├── 🎨 Tailwind CSS 3.4.1 (Styling)
+├── 🔗 Context API (State Management)
+└── 🧪 Jest (Testing Framework)
+
+🌐 API INTEGRATIONS
+├── 💼 LinkedIn Jobs API
+├── 🔍 Indeed Jobs API
+├── 🇮🇳 Naukri Jobs API
+├── 🏢 Glassdoor Jobs API
+├── 💻 Upwork Jobs API
+└── 🔒 Cybersecurity Job Portals
+
+📊 ASSESSMENT FEATURES
+├── 📄 Resume Scoring (Technical Skills, Education, Experience)
+├── 🎤 Interview Simulation (Department-specific Questions)
+├── 📈 Performance Analytics (Scoring Breakdown, Feedback)
+└── 🎯 70% Threshold Logic (Job Offer Qualification)
